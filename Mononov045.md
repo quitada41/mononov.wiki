@@ -30,8 +30,13 @@ I added new API with this release - unfortunately, I modified existing API witho
 You can see the sample source code to use new API here.
 
 To review release notes for older version, please visit the following web sites.
+
 version 0.1
+
 version 0.2
+
 version 0.3
+
 version 0.3.5
-version 0.4 
+
+version 0.4
