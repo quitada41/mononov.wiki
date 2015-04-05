@@ -1,5 +1,3 @@
-## Release note for Mononov v0.4.5
-
 I'm pleased to announce that I've released the version 0.4.5 of the following my tool to find slow memory leak of java applications - called Mononov.
 
 [Tool to find slow memory leak of java applications](http://quitada.hatenablog.jp/entry/2013/02/08/012154)
