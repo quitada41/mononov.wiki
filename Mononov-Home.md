@@ -5,6 +5,7 @@ To detect slow memory leak in java heap area, this tool extracts difference of e
 
 **Preparation**
 Before using this tool, you have to get two java heap histgrams with the following command before and after memory leak.
+
     jmap -histo:live [java process id] > [text filename]
 
 I only test this tool for jmap command bundled in Oracle JVM - especially, Java 6.
