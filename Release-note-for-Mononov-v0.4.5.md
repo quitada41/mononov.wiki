@@ -25,7 +25,7 @@ I added new API with this release - unfortunately, I modified existing API witho
     
     ObjectInfo[] oi = mnv.runMerge();
 
-You can see the sample source code to use new API here.
+You can see the sample source code to use new API [here](https://github.com/quitada41/mononov/blob/mononov_v0.4.5/testSrc/quitada/test/MononovFactoryTest.java).
 
 To review release notes for older version, please visit the following web sites.
 
