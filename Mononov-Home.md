@@ -12,14 +12,14 @@ Before using this tool, you have to get two java heap histgrams with the followi
 
 I only test this tool for jmap command bundled in Oracle JVM - especially, Java 6.
 
-How to use this tool
+**How to use this tool**
+
 This tool is written in Java. So just execute this as a Java appliction with adding this jar file to CLASSPATH. The usage is similar to UNIX diff command like the following.
------
-java quitada.JavaObjectDiff [java histogram file before memory leak] [java histogram file after memory leak]
------
+
+    java quitada.JavaObjectDiff [java histogram file before memory leak] [java histogram file after memory leak]
 
 You will see the following output showing the difference of the number of each obejcts and sort them in descending order like the following.
------
+
     diff    class name
     ----------
     10828 [B
@@ -35,7 +35,6 @@ You will see the following output showing the difference of the number of each o
     -8 java.util.ResourceBundle$CacheKey
     -8 java.util.ResourceBundle$BundleReference
     -8 java.util.ResourceBundle$LoaderReference
------
 
 The first column indicates the difference of the number of each objects. The second column indicates class name for each objects. Larger the number of differences, the object may cause memory leak. So you can start to detect where causes memory leak based on the class name of the object.
 
