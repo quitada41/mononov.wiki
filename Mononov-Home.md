@@ -1,9 +1,11 @@
 Welcome to the mononov wiki!
 
 **What is this tool?**
+
 To detect slow memory leak in java heap area, this tool extracts difference of each object numbers between two java heap hisograms before and after leaking memory.
 
 **Preparation**
+
 Before using this tool, you have to get two java heap histgrams with the following command before and after memory leak.
 
     jmap -histo:live [java process id] > [text filename]
